@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Eslem Attia, étudiante en Business Computing passionnée par le développement web et la programmation.">
+  <title>Eslem Attia — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Accueil"><span>EA</span><i>.</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="nav">
+      <a href="#about">À propos</a><a href="#skills">Compétences</a><a href="#projects">Projets</a><a href="#contact" class="nav-contact">Me contacter ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> ÉTUDIANTE · BUSINESS COMPUTING</div>
+        <h1 class="hero-title"><span class="hero-name">Eslem Attia</span>Je transforme<br>les idées en <span class="gradient">expériences<br>digitales.</span></h1>
+        <p class="intro">Hello, moi c’est <strong>Eslem Attia</strong> — passionnée par le développement web, la programmation et les technologies. J’apprends en construisant, un projet à la fois.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Découvrir mes projets <span>↘</span></a>
+          <a class="button text-button" href="#contact">Parlons ensemble <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>📍 Tunisie</span><span>Disponible pour apprendre & collaborer</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="glass-card">
+          <div class="card-top"><span class="mini-logo">EA</span><span class="status"><i></i> learning mode</span></div>
+          <div class="code-lines"><span class="line muted">// a little about me</span><span><b>const</b> <em>developer</em> = {</span><span class="indent">name: <strong>"Eslem"</strong>,</span><span class="indent">focus: <strong>"Web development"</strong>,</span><span class="indent">mindset: <strong>"Always learning"</strong></span><span>};</span><span class="line cursor">▌</span></div>
+          <div class="card-bottom"><span>HTML · CSS · JavaScript · Python</span><span>✦</span></div>
+        </div>
+        <div class="floating f1">✦ <span>creative thinking</span></div><div class="floating f2">&lt;/&gt; <span>build & learn</span></div>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-label">01 / À PROPOS</div>
+      <div class="about-grid">
+        <h2>Curieuse par nature.<br><span>Développeuse en devenir.</span></h2>
+        <div class="about-text"><p>Je suis étudiante en <strong>Business Computing</strong>. J’aime comprendre comment les choses fonctionnent, résoudre des problèmes et donner vie à des idées grâce au code.</p><p>Mon objectif : continuer à progresser en développement web et créer des solutions utiles, accessibles et bien pensées.</p><div class="quote">“The best way to learn is to build something.”</div></div>
+      </div>
+      <div class="stats"><div><strong>01<span>+</span></strong><small>Curiosité sans limite</small></div><div><strong>∞</strong><small>Idées à explorer</small></div><div><strong>100<span>%</span></strong><small>Motivation à apprendre</small></div></div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-label">02 / COMPÉTENCES</div>
+      <div class="section-heading"><h2>Les outils dans<br>ma <span>boîte à idées.</span></h2><p>Des compétences en développement, programmation<br>et bases de données.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-icon orange">5</span><h3>Front-end</h3><p>HTML · CSS · JavaScript</p><div class="tags"><span>Responsive design</span><span>DOM</span></div></article>
+        <article class="skill-card"><span class="skill-icon purple">⌘</span><h3>Programming</h3><p>C · C++ · C# · Python · PHP</p><div class="tags"><span>Problem solving</span><span>Logic</span></div></article>
+        <article class="skill-card"><span class="skill-icon green">▤</span><h3>Data &amp; Database</h3><p>SQL · Oracle</p><div class="tags"><span>Data basics</span><span>Queries</span></div></article>
+        <article class="skill-card"><span class="skill-icon blue">✳</span><h3>Tools &amp; mindset</h3><p>GitHub · Canva · Teamwork</p><div class="tags"><span>Curiosity</span><span>Learning</span></div></article>
+      </div>
+      <p class="skills-note">Je développe mes compétences en pratiquant : tester, comprendre, corriger et recommencer.</p>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-label">03 / PROJETS</div>
+      <div class="section-heading"><h2>Du code, des idées<br><span>et du concret.</span></h2><p>Quelques projets qui reflètent<br>mon parcours et mes intérêts.</p></div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-visual moodly"><div class="mock-window"><div class="mock-head"><span></span><span></span><span></span><b>Moodly</b></div><div class="mood-content"><small>HOW ARE YOU FEELING TODAY?</small><div class="moods"><span>☀️</span><span>🌿</span><span>☁️</span><span>🌙</span></div><div class="chat-pill">It’s okay to take a moment. ♡</div></div></div></div>
+          <div class="project-info"><div class="project-type">01 · WEB CHATBOT</div><h3>Moodly</h3><p>Un chatbot de soutien émotionnel qui invite à mettre des mots sur son humeur et à prendre un petit moment pour soi.</p><div class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>LocalStorage</span></div><span class="project-status">Projet académique · En développement</span></div>
+        </article>
+        <article class="project reverse">
+          <div class="project-visual wellbeing"><div class="wellbeing-shape"><span class="shape-star">✦</span><div class="wellbeing-note">A safe space<br>to express yourself.</div><div class="shape-circle"></div><div class="shape-line"></div></div></div>
+          <div class="project-info"><div class="project-type">02 · CONCEPT DE PLATEFORME</div><h3>Creative Mind</h3><p>Concept d’une plateforme de bien-être psychologique pour les 8–18 ans, avec des activités créatives pour exprimer ses émotions et un accompagnement professionnel.</p><div class="tags"><span>UX thinking</span><span>Web &amp; mobile</span><span>Social impact</span></div><span class="project-status">Idée de projet · Conception</span></div>
+        </article>
+      </div>
+
+        <article class="project">
+          <div class="project-visual club-visual">
+            <div class="club-preview">
+              <span>ESSECT · CLUB INFORMATIQUE</span>
+              <strong>Club Info</strong>
+              <small>INSCRIPTION · ACTIVITÉS · COMMUNAUTÉ</small>
+              <div class="club-preview-bar">Découvrir le club &nbsp; ↗</div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-type">03 · SITE WEB</div>
+            <h3>Club Informatique</h3>
+            <p>Un site web pour le Club Informatique de l’ESSECT, avec une interface d’inscription et une présentation des activités du club. Ce projet m’a permis de pratiquer la création de pages web et la validation de formulaires.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Formulaires</span></div>
+            <span class="project-status">Projet académique · Développement web</span>
+          </div>
+        </article>
+        <article class="project reverse">
+          <div class="project-visual sql-visual">
+            <div class="sql-preview">
+              <span>DATABASE PROJECT</span>
+              <strong>Gestion de projet</strong>
+              <code>SELECT · JOIN · GROUP BY</code>
+              <div class="sql-table"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-type">04 · BASE DE DONNÉES</div>
+            <h3>Gestion de projet avec SQL</h3>
+            <p>Conception et interrogation d’une base de données pour organiser les projets, les employés, leurs fonctions, les taux horaires et les heures travaillées. Le travail porte sur la modélisation relationnelle et les requêtes SQL.</p>
+            <div class="tags"><span>SQL</span><span>Oracle</span><span>Modélisation</span><span>Requêtes</span></div>
+            <span class="project-status">Projet académique · Base de données</span>
+          </div>
+        </article>
+      <div class="project-footnote">Les projets présentés sont des travaux académiques et des concepts en cours d’évolution.</div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card"><div class="section-label">04 / CONTACT</div><h2>Une idée en tête ?<br><span>Faisons connaissance.</span></h2><p>Je suis ouverte aux échanges, aux collaborations et aux opportunités qui me permettent d’apprendre et d’évoluer.</p><a class="button primary" href="mailto:meriamabdaziz@gmail.com">M’écrire un message <span>↗</span></a><div class="contact-links"><a href="https://github.com/eslemattya-ui" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/eslem-atia-793983317/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+      <div class="contact-decoration">EA<span>.</span></div>
+    </section>
+  </main>
+  <footer><a class="logo" href="#home"><span>EA</span><i>.</i></a><p>Designed with curiosity & coded with care.</p><span>© <span id="year"></span> Eslem Attia</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
